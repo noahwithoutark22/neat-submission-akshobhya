@@ -3,7 +3,7 @@
  "members": [
   "Yash Dubey"
  ],
- "design": "baseline network, lower-power circuit: new neuron netlists, 7x32 row codes",
+ "design": "Recurrent SNN 96-256-2: ABC-searched neuron netlists, 7x32 one-hot row select",
  "category": "one netlist: hardwired weights + flip-flops",
  "rtl": [
   "rtl/neat_decoder.v",
