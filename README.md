@@ -1,4 +1,4 @@
-# Akshobhya: the baseline network in a lower-power circuit
+# Recurrent SNN 96-256-2: ABC-searched neuron netlists, 7x32 one-hot row select
 
 Team **Akshobhya**, member Yash Dubey.
 
