@@ -1,0 +1,9 @@
+strash
+&get -n; &st; &deepsyn -T 3; &put
+rewrite
+rewrite
+dc2 -l
+rewrite
+orchestrate
+map -a -B 0.5
+topo
