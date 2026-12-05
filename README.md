@@ -1,6 +1,6 @@
 # Recurrent SNN 96-256-2: ABC-searched neuron netlists, 7x32 one-hot row select
 
-**Team Akshobhya** · Yash Dubey · NEAT Open Hardware Challenge · Apache-2.0
+*Submission for the NEAT Open Hardware Challenge*
 
 This entry keeps the trained network of the NEAT baseline and rebuilds the circuit that computes it. The weights, the
 seeds, the training and the read-out fit are the baseline's and are untouched. Every output is bit-identical to the
